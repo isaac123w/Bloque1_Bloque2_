@@ -1,5 +1,14 @@
 /*
 1. Serie de Fibonacci para varios términos 
+Entrada: 
+n_valores = [5, 8, 10] 
+Proceso: 
+• Para cada n, generar la serie. 
+• Usar un ciclo que sume los dos anteriores. 
+Salida: 
+Fibonacci(5): 0, 1, 1, 2, 3   
+Fibonacci(8): 0, 1, 1, 2, 3, 5, 8, 13   
+Fibonacci(10): 0, 1, 1, 2, 3, 5, 8, 13, 21, 34
 Seudocódigo:
 Inicio
   Leer cantidadSeries
@@ -43,6 +52,14 @@ variasSeriesFibonacci();
 
 /*
 2. Divisores de varios números 
+Entrada: 
+numeros = [6, 10, 15] 
+Proceso: 
+• Recorrer cada número y calcular sus divisores. 
+Salida: 
+6 → 1, 2, 3, 6   
+10 → 1, 2, 5, 10   
+15 → 1, 3, 5, 15
 Seudocódigo:
 Inicio
   Leer cantidad
@@ -84,6 +101,14 @@ divisoresDeVariosNumeros();
 
 /*
 3. Suma de divisores de varios números 
+Entrada: 
+numeros = [6, 12, 28] 
+Proceso: 
+• Calcular los divisores y sumarlos para cada número. 
+Salida: 
+6 → 12   
+12 → 28   
+28 → 56 
 Seudocódigo:
 Inicio
   Leer cantidad
@@ -127,6 +152,12 @@ sumaDeDivisoresVariosNumeros();
 
 /*
 4. Números perfectos en una lista 
+Entrada: 
+numeros = [6, 10, 28, 30] 
+Proceso: 
+• Comparar cada número con la suma de sus divisores. 
+Salida: 
+Números perfectos: 6, 28
 Seudocódigo:
 Inicio
   Leer cantidad
@@ -177,6 +208,12 @@ numerosPerfectosEnLista();
 
 /*
 5. Números primos en una lista 
+Entrada: 
+numeros = [5, 6, 7, 8, 11] 
+Proceso: 
+• Verificar si cada número solo tiene dos divisores. 
+Salida: 
+Primos: 5, 7, 11
 Seudocódigo:
 Inicio
   Leer cantidad
@@ -227,6 +264,14 @@ numerosPrimosEnLista();
 
 /*
 6. Invertir varios números 
+Entrada: 
+numeros = [123, 456, 780] 
+Proceso: 
+• Extraer los dígitos en orden inverso usando ciclos. 
+Salida: 
+123 → 321   
+456 → 654   
+780 → 87 
 Seudocódigo:
 Inicio
   Leer cantidad
@@ -269,6 +314,14 @@ invertirVariosNumeros();
 
 /*
 7. Contar dígitos de varios números 
+Entrada: 
+numeros = [45, 678, 12345] 
+Proceso: 
+• Dividir cada número entre 10 y contar iteraciones. 
+Salida: 
+45 → 2 dígitos   
+678 → 3 dígitos   
+12345 → 5 dígitos 
 Seudocódigo:
 Inicio
   Leer cantidad
@@ -309,6 +362,16 @@ contarDigitosVariosNumeros();
 
 /*
 8. Factorial de varios números 
+Entrada: 
+numeros = [3, 4, 5] 
+Proceso: 
+• Multiplicar valores consecutivos hasta n. 
+Ejemplo: 
+5! = 5 × 4 × 3 × 2 × 1 = 120 
+Salida: 
+3! = 6   
+4! = 24   
+5! = 120
 Seudocódigo:
 Inicio
   Leer cantidad
@@ -347,6 +410,15 @@ factorialVariosNumeros();
 
 /*
 9. Sumas sucesivas en una lista 
+Entrada: 
+numeros = [2, 3, 4] 
+veces = 4 
+Proceso: 
+• Repetir la suma de cada número veces veces. 
+Salida: 
+2 × 4 = 8   
+3 × 4 = 12   
+4 × 4 = 16
 Seudocódigo:
 Inicio
   Leer cantidad, veces
@@ -386,6 +458,15 @@ sumasSucesivasLista();
 
 /*
 10. Restas sucesivas en una lista 
+Entrada: 
+numeros = [15, 22, 30] 
+valor_resta = 4 
+Proceso: 
+• Restar repetidamente hasta que el resultado sea menor que el valor restado. 
+Salida: 
+15 → 3   
+22 → 2   
+30 → 2
 Seudocódigo:
 Inicio
   Leer cantidad, valorResta

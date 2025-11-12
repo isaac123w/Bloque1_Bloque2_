@@ -1,6 +1,23 @@
 /*
 1. Serie de Fibonacci 
-Seudocódigo:
+Descripción: 
+Generar los primeros n términos de la serie de Fibonacci, donde cada término se obtiene 
+sumando los dos anteriores. 
+Proceso: 
+1. Comenzar con 0 y 1. 
+2. Cada nuevo valor se calcula: nuevo = anterior + actual. 
+3. Repetir hasta obtener n términos. 
+Ejemplo paso a paso: 
+0, 1 → 1   
+1, 1 → 2   
+1, 2 → 3   
+2, 3 → 5   
+3, 5 → 8   
+Entrada: 
+n = 8 
+Salida: 
+Serie: 0, 1, 1, 2, 3, 5, 8, 13 
+Pseudocódigo:
 Inicio
   Leer n
   a ← 0
@@ -36,7 +53,17 @@ serieFibonacci();
 
 /*
 2. Divisores de un número 
-Seudocódigo:
+Descripción: 
+Mostrar todos los números que dividen exactamente al número ingresado. 
+Proceso: 
+1. Recorrer de 1 a n. 
+2. Si n % i == 0, i es divisor. 
+Ejemplo: 
+n = 12   
+Divisores: 1, 2, 3, 4, 6, 12 
+Salida: 
+Divisores: 1, 2, 3, 4, 6, 12 
+Pseudocódigo:
 Inicio
   Leer n
   Para i ← 1 hasta n hacer
@@ -65,6 +92,15 @@ divisoresDeNumero();
 
 /*
 3. Suma de los divisores de un número 
+Descripción: 
+Calcular la suma total de los divisores positivos de un número. 
+Proceso: 
+1. Encontrar los divisores (como en el ejercicio anterior). 
+2. Acumularlos en una variable suma. 
+Ejemplo: 
+Divisores de 12 = 1 + 2 + 3 + 4 + 6 + 12 = 28 
+Salida: 
+Suma de divisores: 28
 Seudocódigo:
 Inicio
   Leer n
@@ -100,6 +136,18 @@ sumarDivisores();
 
 /*
 4. Verificar si un número es perfecto 
+Descripción: 
+Un número es perfecto si la suma de sus divisores (sin incluir él mismo) es igual al número. 
+Proceso: 
+1. Calcular los divisores hasta n - 1. 
+2. Sumar esos valores. 
+3. Comparar con n. 
+Ejemplo: 
+n = 6   
+Divisores (sin incluir 6): 1 + 2 + 3 = 6   
+→ 6 es un número perfecto. 
+Salida: 
+6 es un número perfecto.
 Seudocódigo:
 Inicio
   Leer n
@@ -143,6 +191,18 @@ sumarDivisoresPerfectos();
 
 /*
 5. Verificar si un número es primo 
+Descripción: 
+Un número primo solo tiene dos divisores: 1 y él mismo. 
+Proceso: 
+1. Recorrer del 2 hasta n-1. 
+2. Si n % i == 0, no es primo. 
+Ejemplo: 
+n = 11   
+Divisores: 1 y 11 → primo   
+n = 12   
+Divisores: 1, 2, 3, 4, 6, 12 → no primo 
+Salida: 
+11 es un número primo. 
 Seudocódigo:
 Inicio
   Leer n
@@ -185,6 +245,20 @@ verificarPrimo();
 
 /*
 6. Invertir los dígitos de un número 
+Descripción: 
+Mostrar el número al revés. 
+Proceso: 
+1. Tomar el último dígito con % 10. 
+2. Agregarlo al nuevo número multiplicando por 10 cada vez. 
+3. Dividir el número original entre 10 hasta llegar a 0. 
+Ejemplo: 
+n = 1234   
+Paso 1: tomar 4 → 4   
+Paso 2: tomar 3 → 43   
+Paso 3: tomar 2 → 432   
+Paso 4: tomar 1 → 4321 
+Salida: 
+Número invertido: 4321 
 Seudocódigo:
 Inicio
   Leer n
@@ -213,6 +287,16 @@ invertirDigitos();
 
 /*
 7. Contar dígitos de un número 
+Descripción: 
+Determinar cuántos dígitos tiene un número entero. 
+Proceso: 
+1. Mientras n > 0, dividir entre 10 y aumentar un contador. 
+Ejemplo: 
+n = 9876   
+Iteraciones: 9876 → 987 → 98 → 9 → 0   
+→ Cantidad de dígitos: 4 
+Salida: 
+Cantidad de dígitos: 4
 Seudocódigo:
 Inicio
   Leer n
@@ -239,6 +323,16 @@ contarDigitosDeNumero();
 
 /*
 8. Factorial de un número 
+Descripción: 
+Calcular el producto de todos los enteros desde 1 hasta n. 
+Proceso: 
+1. Iniciar fact = 1. 
+2. Multiplicar en cada paso fact = fact × i. 
+3. Repetir hasta i = n. 
+Ejemplo paso a paso: 
+5! = 5 × 4 × 3 × 2 × 1 = 120 
+Salida: 
+5! = 120
 Seudocódigo:
 Inicio
   Leer n
@@ -263,6 +357,16 @@ factorialDeNumero();
 
 /*
 9. Sumas sucesivas 
+Descripción: 
+Realizar sumas sucesivas de un número. 
+Proceso: 
+1. Repetir una suma tantas veces como indique el usuario. 
+2. Acumular el resultado. 
+Ejemplo: 
+Número = 3, Veces = 4   
+3 + 3 + 3 + 3 = 12 
+Salida: 
+Resultado = 12 
 Seudocódigo:
 Inicio
   Leer numero, veces
@@ -289,6 +393,16 @@ sumasSucesivas();
 
 /*
 10. Restas sucesivas 
+Descripción: 
+Restar un número de manera repetitiva hasta llegar a 0 o menor. 
+Proceso: 
+1. Restar el valor dado en cada ciclo. 
+2. Contar el número de restas necesarias. 
+Ejemplo: 
+Número = 15, Valor = 4   
+15 − 4 − 4 − 4 = 3 
+Salida: 
+Resultado final: 3 
 Seudocódigo:
 Inicio
   Leer numero, valor
